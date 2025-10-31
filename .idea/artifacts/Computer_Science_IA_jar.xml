@@ -1,9 +1,0 @@
-<component name="ArtifactManager">
-  <artifact type="jar" name="Computer Science IA:jar">
-    <output-path>$PROJECT_DIR$/out/artifacts/Computer_Science_IA_jar</output-path>
-    <root id="archive" name="Computer Science IA.jar">
-      <element id="module-output" name="Computer Science IA" />
-      <element id="extracted-dir" path="$PROJECT_DIR$/lib/mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar" path-in-jar="/" />
-    </root>
-  </artifact>
-</component>
