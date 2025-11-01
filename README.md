@@ -22,15 +22,11 @@ I developed this tool for our fabrication team to use. And also, if anyone is us
 ![_alt text](images/sample.jpg)
 
 ##  Setup
-
 ### Prerequisites
 Before running the application, make sure you have the following installed:
 - **Java Development Kit (JDK) 17 or later**  
-  
----
-
-###  Running 
-
+ 
+##  Running  
 #### Option 1: Run from JAR file
 If you just want to use the app:
 
